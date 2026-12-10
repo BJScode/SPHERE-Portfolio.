@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangman Challenge | SPHERE Universe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#ff5159">
+<!-- PART 1: NAVIGATION -->
+<nav><strong>SPHERE / ARCADE</strong><a href="../../index.html#portfolio">← Portfolio</a><a href="code.html">View source code</a><a href="https://github.com/bjscode/hangman" target="_blank" rel="noopener">Original repository ↗</a></nav>
+<main>
+<!-- PART 2: CHARACTER AND TITLE -->
+<header class="hero"><img src="../../assets/shadow.webp" alt="Shadow Cipher"><div><div class="eyebrow">Shadow Cipher / Project mission</div><h1>Hangman Challenge</h1><p>SPHERE Universe · Interactive project demo</p></div></header>
+<!-- PART 3: INTERACTIVE PROJECT -->
+<!-- WORD GAME -->
+<section class="panel"><div class="row spread"><span class="stat" id="score">Score: 0</span><span id="streak">Streak: 0</span><span id="wrong">Wrong: 0 / 6</span><button id="reset" class="primary">New game</button></div><p>Hero energy — six guesses remaining at the start.</p><div id="energy" class="energy" aria-label="Hero energy"></div><h2 id="category">Category</h2><p id="hint"></p><div id="word" class="word" aria-label="Word to guess"></div><div id="keyboard" class="keyboard" aria-label="Choose a letter"></div><p class="status" id="status" role="status">Choose a letter or type on your keyboard.</p></section>
+<!-- PART 4: FOOTER -->
+<footer>SPHERE Universe · Rebuilt project demo · HTML, CSS &amp; JavaScript</footer>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>

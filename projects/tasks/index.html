@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To-Do List | SPHERE Universe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#53caff">
+<!-- PART 1: NAVIGATION -->
+<nav><strong>SPHERE / ARCADE</strong><a href="../../index.html#portfolio">← Portfolio</a><a href="code.html">View source code</a><a href="https://github.com/bjscode/to-do-list" target="_blank" rel="noopener">Original repository ↗</a></nav>
+<main>
+<!-- PART 2: CHARACTER AND TITLE -->
+<header class="hero"><img src="../../assets/titan.webp" alt="Task Titan"><div><div class="eyebrow">Task Titan / Project mission</div><h1>To-Do List</h1><p>SPHERE Universe · Interactive project demo</p></div></header>
+<!-- PART 3: INTERACTIVE PROJECT -->
+<!-- TASK MANAGER -->
+<section class="panel"><h2>Mission control</h2><form id="form" class="row"><input id="task" type="text" maxlength="200" placeholder="Add a task" aria-label="New task" required><button class="primary" type="submit">Add task</button></form><div class="progress" aria-hidden="true"><div id="bar"></div></div><p class="stat" id="count" aria-live="polite">0 of 0 complete</p><div class="row"><button data-filter="all" class="primary">All</button><button data-filter="active">Active</button><button data-filter="done">Completed</button><button id="clear">Clear completed</button></div><ul id="list" class="task-list"></ul><p id="empty" role="status">No tasks yet. Add your first mission.</p></section>
+<!-- PART 4: FOOTER -->
+<footer>SPHERE Universe · Rebuilt project demo · HTML, CSS &amp; JavaScript</footer>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>

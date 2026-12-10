@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Studio | SPHERE Universe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#bd63ff">
+<!-- PART 1: NAVIGATION -->
+<nav><strong>SPHERE / ARCADE</strong><a href="../../index.html#portfolio">← Portfolio</a><a href="code.html">View source code</a><a href="https://github.com/bjscode/Spotify-App" target="_blank" rel="noopener">Original repository ↗</a></nav>
+<main>
+<!-- PART 2: CHARACTER AND TITLE -->
+<header class="hero"><img src="../../assets/soundwave.webp" alt="Soundwave"><div><div class="eyebrow">Soundwave / Project mission</div><h1>Music Studio</h1><p>SPHERE Universe · Interactive project demo</p></div></header>
+<!-- PART 3: INTERACTIVE PROJECT -->
+<!-- MUSIC LIBRARY AND PLAYER -->
+<div class="music-layout"><section class="panel"><h2>Good to see you.</h2><div class="row music-actions"><button id="home" class="primary">Home</button><button id="liked">Liked songs</button><input type="search" id="search" placeholder="Search your music" aria-label="Search your music"></div><div id="tracks"></div><p id="empty" role="status"></p><label class="file-label" for="import">Import your audio files</label><input id="import" type="file" accept="audio/*" multiple><p>Three original instrumental demos are included. You can also import audio you have permission to use.</p></section><section class="panel player"><div class="eyebrow">Now playing</div><h2 id="now">Choose a track</h2><p id="artist">Soundwave studio</p><div class="row"><button id="prev">Previous</button><button id="next">Next</button></div><audio id="audio" controls preload="metadata"></audio><p class="status" id="status" role="status">Select Play to listen.</p></section></div>
+<!-- PART 4: FOOTER -->
+<footer>SPHERE Universe · Rebuilt project demo · HTML, CSS &amp; JavaScript</footer>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>
